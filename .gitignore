@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.uv/
+
+# Test / tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# OS
+.DS_Store
+
+# Library repos do not pin a lockfile
+uv.lock
