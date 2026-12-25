@@ -6,15 +6,15 @@ from marketplace_core.types import Item
 
 
 def make_item(**kw) -> Item:
-    base = dict(
-        id=1,
-        title="item",
-        path="/items/1",
-        price=10.0,
-        currency="GBP",
-        service_fee=None,
-        total_price=None,
-    )
+    base = {
+        "id": 1,
+        "title": "item",
+        "path": "/items/1",
+        "price": 10.0,
+        "currency": "GBP",
+        "service_fee": None,
+        "total_price": None,
+    }
     base.update(kw)
     return Item(**base)
 
